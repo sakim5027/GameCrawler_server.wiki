@@ -1,6 +1,6 @@
 - [Home](https://github.com/codestates/GameCrawler-server/wiki)
 - 팀
-** [Worklog](https://github.com/codestates/GameCrawler-server/wiki/Worklog)
+> * [Worklog](https://github.com/codestates/GameCrawler-server/wiki/Worklog)
 * [Team Rule](https://github.com/codestates/GameCrawler-server/wiki/Team-Rule)
 - 기획
 * [Requirements](https://github.com/codestates/GameCrawler-server/wiki/Requirements)
