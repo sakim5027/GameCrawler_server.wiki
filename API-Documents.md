@@ -1,1 +1,1 @@
-https://app.gitbook.com/@the-crawlers/s/gamecrawler/
+https://app.gitbook.com/invite/the-crawlers?invite=-MXfeq78-Fi0c1Cketm1
